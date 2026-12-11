@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180"><rect x="10" y="10" width="380" height="160" fill="white" stroke="black"/><path d="M10 45H390" stroke="black"/><g font-size="16"><text x="25" y="33">STUDENT</text><text x="25" y="75">PK id : INT</text><text x="25" y="105">name : VARCHAR(100)</text><text x="25" y="135">course : VARCHAR(100)</text></g></svg>

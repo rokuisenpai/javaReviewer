@@ -1,0 +1,1 @@
+27 lessons, 81 lesson questions, 13 exercises, 10 mastery questions, 5 drills. SQLite 3.46.1: 57 scripts verified (54 successful, 3 expected constraint failures). Existing Java viewer labels retained; no browser SQL execution. MySQL not tested. Browser testing pending.

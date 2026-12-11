@@ -1,0 +1,1 @@
+15 lessons; 45 lesson questions; 13 exercises; 15 mastery questions; 5 drills. 28 portable SQL examples checked with SQLite translations; four native-only examples not executed. No native MySQL or Windows installation testing. Browser testing pending.

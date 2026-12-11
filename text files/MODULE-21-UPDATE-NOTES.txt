@@ -1,0 +1,1 @@
+21 lessons, 25 SVG diagrams, 13 exercises, 21 mastery questions, 5 recall drills. SVG XML parsing and one Java 8-targeted example verified. Existing viewer labels still refer to Java; browser testing pending.

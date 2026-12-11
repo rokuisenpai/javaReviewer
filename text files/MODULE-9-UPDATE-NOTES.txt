@@ -1,0 +1,3 @@
+Module 9: 16 lessons, 48 lesson questions, 13 exercises, 10 mastery questions, 5 recall drills.
+45 complete Java programs compiled with javac --release 8 and executed; expected outputs matched.
+Full browser/mobile testing pending. Browser editor is not a compiler.

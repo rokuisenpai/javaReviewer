@@ -1,0 +1,4 @@
+Module 8: 11 lessons, 33 lesson questions, 13 exercises, 10 mastery questions, 5 recall drills.
+35 distinct example/practice programs compiled with javac --release 8 and executed with expected outputs.
+Shared lesson quiz selector fixed to exclude module quiz questions.
+Full browser/mobile testing pending. Browser editor is not a Java compiler.

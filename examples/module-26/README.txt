@@ -1,0 +1,1 @@
+Curated code questions compiled with javac --release 8 and executed; module 17 intentionally throws ArithmeticException. Exam history uses existing progress storage. Manual tasks require instructor/self assessment. No live Java compiler or SQL engine in browser. Active attempt lost on reload. Supplemental prior conceptual questions reused; not individually revalidated.

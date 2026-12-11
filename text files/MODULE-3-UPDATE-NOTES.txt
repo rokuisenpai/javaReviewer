@@ -1,0 +1,32 @@
+JAVA SE 8 ACADEMY — MODULE 3 UPDATE
+
+Module 3: Operators is now populated with all 11 official curriculum lessons:
+1. Introduction to Operators
+2. Arithmetic Operators
+3. Assignment Operators
+4. Relational Operators
+5. Logical Operators
+6. Unary Operators
+7. Increment and Decrement
+8. Ternary Operator
+9. Bitwise Operators
+10. Operator Precedence
+11. Operator Associativity
+
+The final lesson includes a Module 3 Mastery Lab:
+- 5 beginner exercises
+- 5 intermediate exercises
+- 3 advanced exercises
+- 10-question module knowledge test with explanations after submission
+- 5 syntax recall drills
+
+The update preserves the existing HTML/CSS/Vanilla JavaScript architecture and the existing Module 1 and Module 2 files.
+Java examples were compiled with Java SE 8 compatibility (--release 8) and their displayed outputs were checked.
+
+TO OPEN THE WEBSITE
+1. Extract this ZIP file.
+2. Open the java-academy folder.
+3. Double-click index.html in a modern browser.
+4. Open Course Curriculum, then Module 3: Operators.
+
+The practice editor is a learning/answer-comparison interface. It does not compile Java in the browser.

@@ -1,0 +1,25 @@
+PHASE 9 — RELEASE CANDIDATE AUDIT
+Basis: ORIGINAL-MASTER-PROMPT.txt, all 15 sections reviewed.
+1 Role and 3 objectives: learning, recall, practice and assessment supported; educational depth not independently certified.
+2 Technology: static HTML/CSS/vanilla JS; no runtime frameworks or backend. Java editor is comparison only.
+4 Curriculum: 26 titles, 366 lessons in modules 1–25, none missing in content map. Module 26 dedicated exam (27 core questions plus supplemental). Previous content preserved. Not every example recompiled.
+5A Dashboard: existing metrics plus daily training, due cards, weak topics, exam links. Upcoming assessment calendar not implemented.
+5B Curriculum: existing expandable modules and progress. Direct links bypass locks.
+5C Lesson viewer: existing 15-step structure, quizzes and mastery. Content depth and correctness not fully audited; some labels remain generic.
+5D Practice: module exercises, fallback lesson exercises for modules 1–2, editor, line count, reset/copy/hint/solution, comparison and saved attempts. Actual line gutter, live highlighting and per-exercise expected outputs incomplete.
+5E Quiz: module multiple-choice banks and explanations; other formats primarily in mock exam. Per-distractor explanations incomplete.
+5F Training: seven task types, date-based checklist, history and weak-topic selection. Self-assessed attempts, not verified mastery. Difficulty progression and scheduled cross-topic repetition incomplete; some tasks are comparisons rather than purpose-built puzzles.
+5G Flashcards: lesson recall cards, reveal, difficult/remembered ratings, increasing intervals, difficult retry after ten minutes. No flip animation or category filter.
+5H Analytics: module accuracy, study history, exam history, practice and review counts. Weekly aggregation and strong-topic display incomplete.
+5I Notebook: notes, snippets, mistakes, edit/delete, local persistence.
+5J Settings: existing dark theme, font size, goals, reset/clear, backup. Separate editor font size incomplete.
+6 Design: existing dark responsive CSS, added focus and overflow rules. Visual testing blocked.
+7 Lesson structure: inherited 15 steps; exam uses separate UI.
+8 Difficulty: modules 3–25 existing exercise banks; modules 1–2 fallback independent exercises, minimum difficulty counts not met. Module 26 exam challenges instead of separate practice bank.
+9 Consistency: daily goals, checklist, recall scheduling; no custom routine allocation.
+10 Storage: shared localStorage, export/import includes new features. Basic backup validation strengthened, not exhaustive nested schema validation.
+11 Architecture: existing modular files plus platform.js.
+12 Quality: duplicate module-20 script removed; mastery quiz denominator fixed; exam answer comparison case-sensitive and missing answers not credited. Module 26 marked complete upon submission (not passing). Browser controls not exhaustively verified.
+13 QA: Node syntax checks, content inventory, mocked localStorage backup round trip, scoring and timer checks, ZIP integrity. Chromium blocked both file and localhost navigation by administrator policy; no browser interaction, mobile layout or accessibility certification. Native MySQL/JDBC and full Java revalidation pending.
+14 Phases: 1–8 retained; Phase 9 partial implementation and audit. No production-ready claim.
+15 Final expectation: usable learning platform candidate, remaining gaps above must be addressed before release certification.

@@ -1,0 +1,2 @@
+class BankAccount { private int balance; void deposit(int n){if(n<=0 || n>Integer.MAX_VALUE-balance) throw new IllegalArgumentException(); balance+=n;} void withdraw(int n){if(n<=0 || n>balance) throw new IllegalArgumentException(); balance-=n;} int getBalance(){return balance;} }
+public class Example { public static void main(String[] args){BankAccount a=new BankAccount(); a.deposit(100); a.withdraw(30); System.out.println(a.getBalance());} }

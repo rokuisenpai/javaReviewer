@@ -1,0 +1,1 @@
+18 lessons, 13 exercises, 18 mastery questions, 5 drills. 37 Java examples compiled targeting Java 8; 18 offline outputs verified, 19 live examples compile-only. No native MySQL or Connector/J runtime test. Browser testing pending.

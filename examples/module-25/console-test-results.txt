@@ -1,0 +1,28 @@
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+ID:
+Name:
+Course:
+Saved
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+1 | Ana | Java
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+ID:
+1 | Ana | Java
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+ID:
+Name:
+Course:
+Saved
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+1 | Anna | SQL
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+ID:
+Deleted
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+ID:
+Not found
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+ID:
+Invalid input: For input string: "abc"
+1 Add | 2 View | 3 Search | 4 Update | 5 Delete | 0 Exit
+Goodbye

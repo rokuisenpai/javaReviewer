@@ -1,0 +1,2 @@
+CREATE TABLE book (id INTEGER PRIMARY KEY, title VARCHAR(50) NOT NULL, copies INTEGER CHECK (copies >= 0));
+INSERT INTO book VALUES (1,'Java',3),(2,'SQL',2),(3,'UML',0);

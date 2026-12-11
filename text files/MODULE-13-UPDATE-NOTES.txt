@@ -1,0 +1,3 @@
+12 lessons, 36 lesson questions, 13 exercises, 12 mastery questions, 5 drills.
+32 valid programs compiled with javac --release 8 and outputs matched; 5 intentional failures checked for expected diagnostics.
+Browser/mobile testing pending. Practice editor is not a compiler.

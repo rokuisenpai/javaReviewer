@@ -1,0 +1,14 @@
+JAVA SE 8 ACADEMY — MODULE 5 UPDATE
+=====================================
+
+Added js/content/module-05.js with 14 complete Module 5 lesson records matching the existing 15-step Lesson Viewer.
+- 3 knowledge-check questions per lesson (42 total).
+- Guided and independent practice with hints and sample solutions.
+- 13 module exercises: 5 Beginner, 5 Intermediate, 3 Advanced.
+- 10-question module mastery test.
+- 5 syntax recall drills.
+- index.html loads module-05.js after module-04.js.
+
+Preserved Modules 1–4, official curriculum data, navigation, local storage, lesson viewer, and existing project architecture.
+
+The in-browser practice editor does not compile Java. Java examples are intended for Java SE 8.

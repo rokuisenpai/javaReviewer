@@ -1,0 +1,2 @@
+class Student { private final String name; Student(String n){name=n;} public String getName(){return name;} }
+public class Example { public static void main(String[] args){System.out.println(new Student("Ana").getName());} }

@@ -1,0 +1,1 @@
+9 lessons, 13 exercises, 10 mastery questions, 5 recall drills. 28 working examples, 2 intentional compiler errors, 1 runtime exception verified with javac --release 8 and java. Browser testing pending.

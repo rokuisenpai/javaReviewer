@@ -1,0 +1,1 @@
+Module 7: Math Class — 12 lessons, 36 lesson questions, 13 exercises, 10 mastery questions, 5 recall drills. All unique new example and solution programs compiled with javac --release 8; basic outputs checked. Browser UI not tested. Previous modules unchanged. Existing practice is not a browser Java compiler. Modules 8–26 and unfinished platform features remain pending.

@@ -1,0 +1,1 @@
+Java bridge: javac Example.java; java Example; expected output: 2. SVG diagrams are models, not executable Java. Multiplicity labels describe the opposite endpoint. PK = primary key; FK = foreign key.

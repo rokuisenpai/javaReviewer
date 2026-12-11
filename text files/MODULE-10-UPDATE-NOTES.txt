@@ -1,0 +1,4 @@
+10 lessons, 30 lesson questions, 13 exercises, 10 mastery questions, 5 drills.
+33 example projects compiled with javac --release 8 and outputs matched.
+Separate source folders in examples/module-10: examples 01–20 are basic/practical pairs; 21–33 are exercises.
+Browser and mobile testing pending; practice editor is not a compiler.

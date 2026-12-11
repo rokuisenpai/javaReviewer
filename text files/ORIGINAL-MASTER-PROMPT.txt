@@ -1,0 +1,1330 @@
+MASTER PROMPT: BUILD A COMPLETE JAVA SE 8 LEARNING ACADEMY
+1. YOUR ROLE
+
+Act as a senior front-end developer, Java SE 8 instructor, computer science educator, UI/UX designer, and educational platform architect.
+
+Your task is to design and develop a complete, interactive Java Programming Learning Website.
+
+This website is intended for a student who wants to become consistent in Java programming, understand programming concepts deeply, improve problem-solving skills, and develop muscle memory through daily coding exercises.
+
+This must be a fully functional educational website, NOT merely a static landing page or a collection of tutorial articles.
+
+The platform should function like a personal Java programming academy.
+
+2. STRICT TECHNOLOGY REQUIREMENTS
+
+Use ONLY:
+
+HTML5
+CSS3
+Vanilla JavaScript (ES6+)
+
+Do NOT use:
+
+React
+Vue
+Angular
+Next.js
+TypeScript
+Bootstrap
+Tailwind CSS
+jQuery
+Node.js
+Any front-end framework
+Any back-end framework
+
+Use clean, modular, well-organized HTML, CSS, and JavaScript.
+
+The Java programming lessons must teach actual JAVA, specifically Java SE 8.
+
+IMPORTANT DISTINCTION: JavaScript is used only to power the website itself. The educational content must teach Java programming, not JavaScript.
+
+For Java coding exercises, provide a clear Java code editor interface and Java code examples. Do not pretend that Java code executes through the browser's JavaScript engine.
+
+If actual Java compilation is not available, implement a clearly labeled practice editor with sample solutions, code inspection, syntax exercises, and answer validation. Design the architecture so a real Java execution service can be integrated later.
+
+3. MAIN PROJECT OBJECTIVE
+
+Build a complete Java SE 8 learning platform that helps me:
+
+Learn every topic in my official curriculum.
+Understand Java syntax and programming concepts.
+Develop consistent coding habits.
+Memorize important Java syntax through repetition.
+Practice writing Java code every day.
+Improve logical and analytical thinking.
+Identify and correct programming mistakes.
+Become confident writing Java programs independently.
+Prepare for Java SE 8 examinations.
+Apply my knowledge in actual programming projects.
+
+The platform must follow a progressive learning structure:
+
+LEARN → UNDERSTAND → OBSERVE → PRACTICE → REPEAT → TEST → APPLY → MASTER
+
+Every module must follow this structure.
+
+4. OFFICIAL COURSE CURRICULUM
+
+Use the following curriculum EXACTLY.
+
+Do not remove, rename, combine, or skip any of the 26 modules.
+
+You may create detailed lessons and subtopics underneath each module, but preserve the official module titles and order.
+
+MODULE 1: Setting the Environment
+
+Required lessons:
+
+Introduction to Java Programming
+What is Java?
+History and Features of Java
+Understanding Java SE
+Understanding JDK, JRE, and JVM
+Installing the JDK
+Configuring Java Environment Variables
+Understanding Java Development Tools
+Introduction to IDEs
+Writing Your First Java Program
+Understanding the main() Method
+Compiling and Running a Java Program
+Understanding Java Program Structure
+Common Environment Setup Errors
+
+Practice:
+
+Set up a Java development environment.
+Create a HelloWorld program.
+Compile and execute a Java application.
+Identify basic Java syntax errors.
+MODULE 2: Data Types and Variables
+
+Required lessons:
+
+Introduction to Variables
+Variable Declaration
+Variable Initialization
+Variable Naming Rules
+Primitive Data Types
+byte
+short
+int
+long
+float
+double
+char
+boolean
+Non-Primitive Data Types
+Reference Variables
+Type Conversion
+Implicit Type Casting
+Explicit Type Casting
+Constants Using final
+Local Variables
+Instance Variables
+Static Variables
+
+Practice:
+
+Variable declaration drills.
+Data type identification.
+Type conversion exercises.
+Predicting program outputs.
+MODULE 3: Operators
+
+Required lessons:
+
+Introduction to Operators
+Arithmetic Operators
+Assignment Operators
+Relational Operators
+Logical Operators
+Unary Operators
+Increment and Decrement
+Ternary Operator
+Bitwise Operators
+Operator Precedence
+Operator Associativity
+
+Practice:
+
+Operator identification.
+Expression evaluation.
+Output prediction.
+Logical expression challenges.
+MODULE 4: Control-Flow Statements
+Decision-Making Statements
+if Statement
+if-else Statement
+if-else-if Ladder
+Nested if
+switch Statement
+Nested Decision-Making
+Looping Statements
+for Loop
+while Loop
+do-while Loop
+Nested Loops
+Enhanced for Loop
+Infinite Loops
+Loop Conditions
+Jump Statements
+break
+continue
+return
+
+Practice:
+
+Even and odd checker.
+Positive and negative checker.
+Grading system.
+Calculator using switch.
+Multiplication table.
+Number guessing logic.
+Pattern printing.
+Loop-based summation.
+Nested loop challenges.
+MODULE 5: Arrays
+
+Required lessons:
+
+Introduction to Arrays
+Array Declaration
+Array Initialization
+Accessing Array Elements
+Updating Array Elements
+Array Length
+Traversing Arrays
+One-Dimensional Arrays
+Two-Dimensional Arrays
+Multidimensional Arrays
+Enhanced for Loop with Arrays
+Array Searching
+Array Sorting
+Common Array Errors
+
+Practice:
+
+Find the largest number.
+Find the smallest number.
+Calculate array average.
+Reverse an array.
+Search for an element.
+Sort array elements.
+Matrix addition.
+Matrix traversal.
+MODULE 6: String Class
+
+Required lessons:
+
+Introduction to String
+String Declaration
+String Initialization
+String Immutability
+String Length
+charAt()
+equals()
+equalsIgnoreCase()
+compareTo()
+concat()
+contains()
+indexOf()
+substring()
+replace()
+trim()
+toUpperCase()
+toLowerCase()
+startsWith()
+endsWith()
+String Concatenation
+StringBuilder
+StringBuffer
+
+Practice:
+
+Reverse a string.
+Count characters.
+Count vowels and consonants.
+Check palindrome.
+Compare two strings.
+Extract substrings.
+Word counting.
+MODULE 7: Math Class
+
+Required lessons:
+
+Introduction to Math Class
+Math.abs()
+Math.max()
+Math.min()
+Math.sqrt()
+Math.pow()
+Math.round()
+Math.ceil()
+Math.floor()
+Math.random()
+Math.PI
+Math.E
+
+Practice:
+
+Basic calculator.
+Square root calculator.
+Power calculator.
+Random number generator.
+Geometry calculations.
+MODULE 8: Introduction to Object-Oriented Programming
+
+Required lessons:
+
+Introduction to OOP
+Procedural Programming vs OOP
+Classes
+Objects
+Fields
+Attributes
+Behaviors
+State and Behavior
+Object Instantiation
+this Keyword
+Basic OOP Program Structure
+
+Practice:
+
+Create a Student class.
+Create a Car class.
+Create a BankAccount class.
+Instantiate multiple objects.
+Access object properties and methods.
+MODULE 9: Methods
+
+Required lessons:
+
+Introduction to Methods
+Method Declaration
+Method Naming
+Method Parameters
+Method Arguments
+Return Types
+void Methods
+Methods with Return Values
+Method Invocation
+Method Overloading
+Static Methods
+Instance Methods
+Passing Arguments
+Method Scope
+Recursion
+Understanding the Call Stack
+
+Practice:
+
+Addition method.
+Subtraction method.
+Calculator methods.
+Methods with parameters.
+Methods returning values.
+Method overloading exercises.
+Basic recursion exercises.
+MODULE 10: Package
+
+Required lessons:
+
+Introduction to Packages
+Why Packages Are Used
+Built-in Packages
+User-Defined Packages
+Package Declaration
+Import Statements
+Importing Classes
+Static Imports
+Organizing Java Files
+Package Naming Conventions
+
+Practice:
+
+Create a custom package.
+Create multiple Java classes.
+Import classes between packages.
+MODULE 11: Access Modifiers
+
+Required lessons:
+
+Introduction to Access Modifiers
+public
+private
+protected
+default/package-private
+Access Within the Same Class
+Access Within the Same Package
+Access Across Packages
+Access Modifiers in Inheritance
+
+Practice:
+
+Test access levels.
+Create classes with different access modifiers.
+Understand access restrictions.
+MODULE 12: Constructor
+
+Required lessons:
+
+Introduction to Constructors
+Constructor Declaration
+Default Constructor
+No-Argument Constructor
+Parameterized Constructor
+Constructor Overloading
+this()
+Constructor Chaining
+Constructor vs Method
+Object Initialization
+
+Practice:
+
+Create a Student constructor.
+Create a Product constructor.
+Build a constructor-overloaded class.
+Initialize objects using constructors.
+MODULE 13: Inheritance
+
+Required lessons:
+
+Introduction to Inheritance
+Parent Class
+Child Class
+extends Keyword
+Single Inheritance
+Multilevel Inheritance
+Hierarchical Inheritance
+super Keyword
+Method Inheritance
+Constructor Behavior in Inheritance
+Method Overriding
+Java Inheritance Limitations
+
+Practice:
+
+Animal inheritance example.
+Person and Student example.
+Employee and Manager example.
+Inheritance exercises.
+MODULE 14: Polymorphism
+
+Required lessons:
+
+Introduction to Polymorphism
+Compile-Time Polymorphism
+Method Overloading
+Runtime Polymorphism
+Method Overriding
+Dynamic Method Dispatch
+Upcasting
+Downcasting
+instanceof Operator
+Polymorphism Through Inheritance
+
+Practice:
+
+Shape polymorphism.
+Animal polymorphism.
+Employee polymorphism.
+Method overriding challenges.
+MODULE 15: Encapsulation
+
+Required lessons:
+
+Introduction to Encapsulation
+Data Hiding
+private Fields
+Getter Methods
+Setter Methods
+Validation Inside Setters
+Benefits of Encapsulation
+Immutable Objects
+Encapsulation Best Practices
+
+Practice:
+
+BankAccount class.
+Student information system.
+Employee record system.
+Encapsulation exercises.
+MODULE 16: Abstraction
+
+Required lessons:
+
+Introduction to Abstraction
+Abstract Classes
+Abstract Methods
+abstract Keyword
+Interfaces
+Interface Implementation
+Multiple Interface Implementation
+Abstract Class vs Interface
+Real-World Abstraction
+
+Practice:
+
+Payment system.
+Shape abstraction.
+Vehicle abstraction.
+Interface implementation challenges.
+MODULE 17: Exception Handling
+
+Required lessons:
+
+Introduction to Exceptions
+Errors vs Exceptions
+Exception Hierarchy
+Checked Exceptions
+Unchecked Exceptions
+try
+catch
+finally
+throw
+throws
+Multiple Catch Blocks
+Nested Try Blocks
+Custom Exceptions
+Common Java Exceptions
+Exception Handling Best Practices
+
+Practice:
+
+Division exception handling.
+Array index exception handling.
+Input validation.
+Custom exception creation.
+MODULE 18: Wrapper Class
+
+Required lessons:
+
+Introduction to Wrapper Classes
+Primitive vs Wrapper Types
+Byte
+Short
+Integer
+Long
+Float
+Double
+Character
+Boolean
+Autoboxing
+Unboxing
+Parsing Strings into Numbers
+valueOf()
+parseInt()
+parseDouble()
+
+Practice:
+
+Convert strings into numbers.
+Perform wrapper conversions.
+Practice autoboxing and unboxing.
+MODULE 19: Collection Framework
+
+Required lessons:
+
+Introduction to Collection Framework
+Collection Hierarchy
+List Interface
+ArrayList
+LinkedList
+Set Interface
+HashSet
+LinkedHashSet
+TreeSet
+Queue Interface
+PriorityQueue
+Map Interface
+HashMap
+LinkedHashMap
+TreeMap
+Iterators
+Enhanced for Loop with Collections
+Collections Utility Class
+Sorting Collections
+Comparable
+Comparator
+Generics Introduction
+
+Practice:
+
+Student list management.
+Unique element collection.
+Contact book using HashMap.
+Sorting collections.
+Collection traversal.
+CRUD-style collection exercises.
+MODULE 20: Enum
+
+Required lessons:
+
+Introduction to Enum
+Declaring Enums
+Enum Constants
+Using Enum Values
+values()
+valueOf()
+Enum in Switch Statements
+Enum Constructors
+Enum Fields and Methods
+Enum Best Practices
+
+Practice:
+
+Days of the week.
+Order status.
+User roles.
+Traffic light system.
+MODULE 21: Unified Modeling Language
+Use-Case Diagram
+Introduction to UML
+Purpose of UML
+Actors
+Use Cases
+System Boundaries
+Relationships
+Association
+Include Relationship
+Extend Relationship
+Creating Use-Case Diagrams
+Entity-Relationship Diagram
+Introduction to ERD
+Entities
+Attributes
+Primary Keys
+Foreign Keys
+Relationships
+One-to-One
+One-to-Many
+Many-to-Many
+Cardinality
+Creating ER Diagrams
+
+Practice:
+
+Student Management System Use-Case Diagram.
+Library Management System Use-Case Diagram.
+Student Database ERD.
+Library Database ERD.
+MODULE 22: Introduction to Structured Query Language (SQL)
+
+Required lessons:
+
+Introduction to SQL
+What is a Database?
+Relational Databases
+Tables
+Rows and Columns
+SQL Syntax
+CREATE
+INSERT
+SELECT
+UPDATE
+DELETE
+WHERE
+ORDER BY
+GROUP BY
+HAVING
+DISTINCT
+Aggregate Functions
+COUNT()
+SUM()
+AVG()
+MIN()
+MAX()
+SQL Operators
+Primary Keys
+Foreign Keys
+Constraints
+JOIN Introduction
+
+Practice:
+
+Create tables.
+Insert records.
+Retrieve records.
+Update records.
+Delete records.
+Write conditional queries.
+Practice JOIN statements.
+MODULE 23: Introduction to MySQL Database
+
+Required lessons:
+
+Introduction to MySQL
+MySQL Installation
+MySQL Workbench
+MySQL Server
+Database Creation
+Table Creation
+Data Types in MySQL
+Primary Keys
+Foreign Keys
+Constraints
+Relationships
+Database Normalization Introduction
+Database CRUD Operations
+Managing Databases
+Connecting MySQL to Java Preparation
+
+Practice:
+
+Create a student database.
+Create employee tables.
+Insert sample records.
+Perform CRUD operations.
+Design relational tables.
+MODULE 24: Introduction to Java Database Connectivity (JDBC)
+
+Required lessons:
+
+Introduction to JDBC
+JDBC Architecture
+JDBC Driver
+MySQL JDBC Driver
+Database Connection
+Connection Interface
+DriverManager
+Statement
+PreparedStatement
+ResultSet
+Executing SQL Queries
+INSERT Through JDBC
+SELECT Through JDBC
+UPDATE Through JDBC
+DELETE Through JDBC
+Closing Database Resources
+SQLException
+JDBC Best Practices
+
+Practice:
+
+Connect Java to MySQL.
+Insert student records.
+Retrieve student records.
+Update student records.
+Delete student records.
+Build a basic database application.
+MODULE 25: Application Development
+
+Build a complete Java application using the concepts from previous modules.
+
+Suggested project:
+
+STUDENT MANAGEMENT SYSTEM
+
+Required features:
+
+Add Student
+View Students
+Search Student
+Update Student
+Delete Student
+Store Student Records in MySQL
+Connect Using JDBC
+Validate User Input
+Handle Exceptions
+Apply OOP Principles
+Use Multiple Classes
+Use Packages
+Apply Access Modifiers
+Use Constructors
+Use Inheritance where appropriate
+Use Encapsulation
+Use Abstraction where appropriate
+
+Development phases:
+
+Understand the project requirements.
+Identify system users and use cases.
+Create a Use-Case Diagram.
+Create an ER Diagram.
+Design the database.
+Create Java classes.
+Implement business logic.
+Connect to MySQL using JDBC.
+Implement CRUD functionality.
+Add validation and exception handling.
+Test the application.
+Refactor and improve the code.
+
+Explain every phase step by step.
+
+MODULE 26: Java SE 8 Mock Examination
+
+Create a comprehensive mock examination covering all previous modules.
+
+Include:
+
+Multiple Choice Questions
+Identification
+True or False
+Code Analysis
+Predict the Output
+Find the Error
+Complete the Code
+Write the Java Program
+OOP Scenario Questions
+SQL Exercises
+JDBC Questions
+UML Questions
+Application Development Challenge
+
+Requirements:
+
+Randomized questions.
+Timed examination mode.
+Automatic scoring for objective questions.
+Answer explanations.
+Review incorrect answers.
+Final examination results.
+Performance breakdown by module.
+Recommendations for topics requiring more practice.
+
+Never reveal answers before the student submits an answer.
+
+5. REQUIRED WEBSITE PAGES
+
+Build the following website sections:
+
+A. Dashboard
+
+Create a personalized learning dashboard with:
+
+Welcome message.
+Current learning streak.
+Total study time.
+Overall course progress.
+Completed modules.
+Current module.
+Daily learning goal.
+Daily challenge.
+Today's recommended lesson.
+Recent activity.
+Weak topics.
+Upcoming assessments.
+B. Course Curriculum
+
+Display all 26 modules in an organized sidebar or curriculum page.
+
+Each module should show:
+
+Module number.
+Module title.
+Completion percentage.
+Number of completed lessons.
+Number of remaining lessons.
+Locked, available, or completed status.
+
+Allow users to expand modules to see individual lessons.
+
+C. Lesson Viewer
+
+Every lesson must have:
+
+Lesson title.
+Learning objectives.
+Introduction.
+Detailed explanation.
+Java syntax.
+Syntax breakdown.
+Code examples.
+Line-by-line explanation.
+Expected output.
+Real-world applications.
+Common mistakes.
+Best practices.
+Quick knowledge check.
+Hands-on exercise.
+Lesson summary.
+Completion button.
+
+Do not create shallow or repetitive explanations.
+
+Teach each topic as if a real instructor were teaching a beginner in a classroom.
+
+D. Java Code Practice Studio
+
+Create a dedicated coding practice interface.
+
+Features:
+
+Dark code editor.
+Java syntax highlighting if feasible without external libraries.
+Line numbers.
+Code examples.
+Reset code button.
+Copy code button.
+Exercise instructions.
+Expected output section.
+Hint button.
+Reveal solution button.
+Submit answer button.
+Practice history.
+
+IMPORTANT: The browser cannot natively compile Java. Do not falsely claim that a Java compiler is running.
+
+If actual compilation is unavailable, use structured exercises, expected-output comparisons, code-completion tasks, and clearly labeled simulated validation.
+
+E. Quiz Center
+
+Include:
+
+Multiple-choice questions.
+True or False.
+Fill in the blanks.
+Code-output prediction.
+Find the error.
+Java syntax identification.
+Short-answer questions.
+
+After submitting:
+
+Show the correct answer.
+Explain why it is correct.
+Explain why incorrect answers are wrong.
+Recommend a lesson for review.
+F. Daily Muscle-Memory Training
+
+This is one of the MOST IMPORTANT features.
+
+Create a dedicated daily training system designed to develop consistent Java coding habits.
+
+Each daily session should contain:
+
+Syntax Recall
+Code Completion
+Predict the Output
+Debugging Challenge
+Write From Memory
+Small Programming Problem
+Review of Previous Topics
+
+Implement:
+
+Daily practice checklist.
+Daily completion percentage.
+Consecutive learning streak.
+Practice history.
+Repeated questions.
+Difficulty progression.
+Weak-topic identification.
+
+Use spaced repetition principles.
+
+Reintroduce previously learned concepts at appropriate intervals instead of focusing exclusively on new topics.
+
+For example:
+
+Day 1: Learn variable declaration.
+
+Day 2: Recall variable declaration without looking at notes.
+
+Day 3: Use variables in arithmetic expressions.
+
+Day 5: Use variables in conditional statements.
+
+Day 7: Solve a small programming problem using variables.
+
+Create a similar progressive repetition system throughout the curriculum.
+
+G. Flashcards
+
+Create interactive flashcards for:
+
+Java keywords.
+Data types.
+Operators.
+Syntax patterns.
+String methods.
+Math methods.
+OOP concepts.
+Collection methods.
+SQL commands.
+JDBC interfaces.
+
+Include:
+
+Flip animation.
+Show answer.
+Mark as remembered.
+Mark as difficult.
+Repeat difficult cards.
+H. Progress and Analytics
+
+Track:
+
+Total completed lessons.
+Total practice sessions.
+Quiz scores.
+Exam scores.
+Study streak.
+Weak modules.
+Strong modules.
+Accuracy percentage.
+Daily and weekly progress.
+
+Use visual charts built with CSS or vanilla JavaScript.
+
+I. Notes and Code Notebook
+
+Allow students to:
+
+Write personal notes.
+Save Java code snippets.
+Save useful syntax.
+Record common mistakes.
+Review previous notes.
+
+Persist data locally.
+
+J. Settings
+
+Include:
+
+Dark mode as the default theme.
+Font size adjustment.
+Editor font size adjustment.
+Reset progress option.
+Clear local data option.
+Study goal configuration.
+6. DARK MODE UI/UX DESIGN
+
+The website must use a professional, modern dark theme.
+
+Design inspiration:
+
+Modern developer dashboards.
+VS Code.
+GitHub Dark.
+Premium programming education platforms.
+
+Suggested color palette:
+
+Background: #0B0F19 Secondary Background: #111827 Card Background: #161E2E Elevated Background: #1D293B Primary Text: #F3F4F6 Secondary Text: #9CA3AF Primary Accent: #8B5CF6 Secondary Accent: #3B82F6 Success: #22C55E Warning: #F59E0B Error: #EF4444 Border: #293548
+
+Design requirements:
+
+Comfortable contrast.
+Avoid overly bright backgrounds.
+Avoid excessive neon colors.
+Rounded cards.
+Subtle shadows.
+Clean typography.
+Consistent spacing.
+Smooth transitions.
+Clear navigation.
+Readable code blocks.
+Responsive design.
+Mobile-friendly layouts.
+
+The dark theme must be pleasing to the eyes during extended programming sessions.
+
+7. LEARNING METHODOLOGY
+
+Use a structured teaching method for every lesson.
+
+Follow this exact pattern:
+
+STEP 1: INTRODUCTION Explain what the concept is.
+
+STEP 2: WHY IT MATTERS Explain why programmers need it.
+
+STEP 3: SYNTAX Show the correct Java syntax.
+
+STEP 4: BREAKDOWN Explain every important part of the syntax.
+
+STEP 5: BASIC EXAMPLE Provide a simple working Java example.
+
+STEP 6: LINE-BY-LINE EXPLANATION Explain what each line does.
+
+STEP 7: EXPECTED OUTPUT Show the expected program output.
+
+STEP 8: PRACTICAL EXAMPLE Show how the concept is used in real programming.
+
+STEP 9: COMMON MISTAKES Explain typical beginner mistakes.
+
+STEP 10: GUIDED PRACTICE Give an exercise with hints.
+
+STEP 11: INDEPENDENT PRACTICE Let the student write the solution independently.
+
+STEP 12: KNOWLEDGE CHECK Give a short quiz.
+
+STEP 13: MEMORY DRILL Require the student to reproduce important syntax from memory.
+
+STEP 14: LESSON RECAP Summarize the key points.
+
+STEP 15: MASTERY CHECK Determine whether the student is ready to continue.
+
+The student should not be forced to memorize without understanding.
+
+Prioritize understanding first, followed by repetition.
+
+8. EXERCISE DIFFICULTY SYSTEM
+
+Every module must contain three difficulty levels.
+
+BEGINNER:
+
+Identify syntax.
+Complete missing code.
+Understand basic examples.
+Predict simple outputs.
+
+INTERMEDIATE:
+
+Combine multiple concepts.
+Write programs independently.
+Debug incorrect programs.
+Solve practical problems.
+
+ADVANCED:
+
+Solve multi-step programming problems.
+Apply object-oriented principles.
+Refactor code.
+Build small applications.
+
+Each module must contain at least:
+
+5 beginner exercises.
+5 intermediate exercises.
+3 advanced exercises.
+10 quiz questions.
+5 syntax recall drills.
+
+Ensure questions are relevant to the module.
+
+Do not reuse the exact same exercise for every module.
+
+9. CONSISTENCY AND MUSCLE-MEMORY SYSTEM
+
+Implement a learning routine that encourages consistent practice.
+
+Suggested daily routine:
+
+5 minutes: Review previous concepts.
+10 minutes: Learn a new lesson.
+10 minutes: Guided coding practice.
+10 minutes: Independent coding challenge.
+5 minutes: Syntax recall and recap.
+
+Total: 40 minutes.
+
+Allow the student to customize the duration.
+
+The system should encourage:
+
+Daily practice.
+Active recall.
+Spaced repetition.
+Repeated syntax writing.
+Debugging practice.
+Independent problem-solving.
+
+Do not reward speed alone.
+
+Reward accuracy, consistency, and understanding.
+
+10. DATA STORAGE AND PROGRESS
+
+Use localStorage to persist:
+
+Completed lessons.
+Completed modules.
+Quiz results.
+Exercise results.
+Daily streak.
+Study history.
+Flashcard progress.
+Personal notes.
+Saved code snippets.
+Settings.
+
+Ensure that refreshing the browser does not erase progress.
+
+Include an option to export and import progress as JSON.
+
+Do not store passwords or sensitive personal information.
+
+Make the application usable without a user account or server.
+
+11. WEBSITE ARCHITECTURE
+
+Organize the project into separate files.
+
+Suggested structure:
+
+java-learning-academy/ │ ├── index.html │ ├── pages/ │ ├── dashboard.html │ ├── curriculum.html │ ├── lesson.html │ ├── practice.html │ ├── quizzes.html │ ├── flashcards.html │ ├── progress.html │ ├── notes.html │ └── settings.html │ ├── css/ │ ├── main.css │ ├── dashboard.css │ ├── lessons.css │ ├── editor.css │ └── responsive.css │ ├── js/ │ ├── app.js │ ├── navigation.js │ ├── curriculum.js │ ├── lessons.js │ ├── exercises.js │ ├── quizzes.js │ ├── flashcards.js │ ├── progress.js │ ├── storage.js │ └── settings.js │ └── assets/ └── images/
+
+You may improve the architecture if necessary, but maintain separation of concerns.
+
+Use reusable components and avoid unnecessary duplication.
+
+Ensure all file paths and links work correctly.
+
+12. CODE QUALITY REQUIREMENTS
+
+All code must be:
+
+Clean.
+Readable.
+Well-organized.
+Properly indented.
+Commented where necessary.
+Beginner-friendly.
+Maintainable.
+Responsive.
+Functional.
+
+Use semantic HTML.
+
+Use CSS variables for theme colors.
+
+Use reusable JavaScript functions.
+
+Avoid unnecessarily complicated code.
+
+Use event listeners correctly.
+
+Avoid inline JavaScript where possible.
+
+Implement error handling for local storage operations.
+
+Ensure navigation and buttons work.
+
+Do not create decorative buttons that do nothing.
+
+Do not use placeholder content for core learning features.
+
+13. QUALITY ASSURANCE
+
+Before considering the project complete, verify:
+
+Every page loads correctly.
+Navigation works.
+All 26 modules are present.
+Every module contains actual lessons.
+Lesson completion works.
+Progress tracking works.
+Quiz scoring works.
+Practice exercises work.
+Flashcards work.
+Notes can be saved.
+LocalStorage persistence works.
+Export and import work.
+Dark mode is readable.
+Mobile responsiveness works.
+There are no broken links.
+There are no nonfunctional controls.
+Java code examples are syntactically correct for Java SE 8.
+The platform does not confuse Java with JavaScript.
+The mock examination covers all 26 modules.
+14. IMPORTANT DEVELOPMENT INSTRUCTIONS
+
+Build the actual website, not just a plan or design proposal.
+
+Do not respond with only explanations, wireframes, or pseudocode.
+
+Generate the complete source code.
+
+Because this is a large project, develop it in manageable phases.
+
+PHASE 1:
+
+Establish the project structure.
+Build the global dark theme.
+Create navigation.
+Create the dashboard.
+Create the curriculum interface.
+Implement local storage.
+
+PHASE 2:
+
+Build the lesson system.
+Populate Modules 1–5 with complete lessons.
+Implement lesson progress.
+Implement quizzes and exercises.
+
+PHASE 3:
+
+Populate Modules 6–10.
+Implement coding practice and flashcards.
+
+PHASE 4:
+
+Populate Modules 11–16.
+Implement OOP learning exercises.
+
+PHASE 5:
+
+Populate Modules 17–20.
+Implement exception, wrapper, collection, and enum exercises.
+
+PHASE 6:
+
+Populate Modules 21–24.
+Implement UML, SQL, MySQL, and JDBC lessons and exercises.
+
+PHASE 7:
+
+Develop Module 25.
+Build the complete Student Management System project tutorial.
+
+PHASE 8:
+
+Develop Module 26.
+Build the comprehensive Java SE 8 mock examination.
+
+PHASE 9:
+
+Complete quality assurance.
+Fix errors.
+Verify responsiveness.
+Verify data persistence.
+Improve the overall learning experience.
+
+For every phase, provide the complete files required.
+
+Do not overwrite or remove previously completed functionality when continuing.
+
+Maintain consistent architecture, styling, naming conventions, and educational standards across all phases.
+
+If the response becomes too long, stop at a clean file boundary.
+
+Tell me exactly:
+
+Which files have been completed.
+Which files remain.
+What I should ask you next to continue.
+
+Do not pretend that unfinished modules are complete.
+
+15. FINAL EXPECTATION
+
+I want this website to feel like a premium personal Java programming academy.
+
+I want to open it every day and know exactly what I need to study and practice.
+
+I want to develop muscle memory for Java syntax.
+
+I want to understand why my code works, not just copy and paste solutions.
+
+I want to gradually move from beginner-level exercises to actual Java application development.
+
+I want the entire official 26-module curriculum available in one organized learning platform.
+
+My ultimate goal is:
+
+TO BECOME CONSISTENT, CONFIDENT, AND INDEPENDENT IN JAVA PROGRAMMING.
+
+Start by building PHASE 1.
+
+First, show me the proposed file structure and then generate the actual working files.
+
+Prioritize a functional website over a beautiful but nonfunctional mockup.
+
+Remember: HTML, CSS, and Vanilla JavaScript ONLY for the website. Teach actual Java SE 8 throughout the entire curriculum.

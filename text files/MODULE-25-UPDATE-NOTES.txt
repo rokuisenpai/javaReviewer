@@ -1,0 +1,1 @@
+12 phases, 13 exercises, 36 lesson questions, 12 mastery questions, 5 drills. Eight Java files compiled targeting Java 8; 13 offline assertions and scripted console flow passed. Two SVG files XML parsed. MySQL and browser execution pending. Single-table course label, exact ID search, autocommit for single statements; separate rollback SQL demo.

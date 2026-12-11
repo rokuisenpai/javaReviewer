@@ -1,0 +1,2 @@
+final class Student { private final int[] scores; Student(int[] s){scores=s.clone();} int[] getScores(){return scores.clone();} }
+public class Example { public static void main(String[] args){int[] a={90}; Student s=new Student(a); a[0]=0; s.getScores()[0]=1; System.out.println(s.getScores()[0]);} }

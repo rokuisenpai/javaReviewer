@@ -1,0 +1,53 @@
+JAVA SE 8 ACADEMY — MODULE 4 UPDATE
+
+Added: Module 4 — Control-Flow Statements
+
+Official curriculum order preserved (19 lessons):
+1. Decision-Making Statements
+2. if Statement
+3. if-else Statement
+4. if-else-if Ladder
+5. Nested if
+6. switch Statement
+7. Nested Decision-Making
+8. Looping Statements
+9. for Loop
+10. while Loop
+11. do-while Loop
+12. Nested Loops
+13. Enhanced for Loop
+14. Infinite Loops
+15. Loop Conditions
+16. Jump Statements
+17. break
+18. continue
+19. return
+
+Each lesson includes the existing 15-step lesson format: objectives, introduction,
+why it matters, syntax, breakdown, Java example, line explanations, expected output,
+practical example, mistakes, guided practice, independent practice, knowledge check,
+memory drill, recap, and mastery checklist.
+
+Module 4 Mastery Lab:
+- 5 beginner exercises
+- 5 intermediate exercises
+- 3 advanced exercises
+- 10-question module quiz with explanations after submission
+- 5 syntax recall drills
+
+Technical changes:
+- Added js/content/module-04.js and loaded it from index.html.
+- Generalized the module mastery lab renderer so Module 3 and Module 4 use
+  the same reusable implementation without removing Module 3 functionality.
+- Existing Modules 1–3 and the existing CSS/storage/app architecture retained.
+- Website remains HTML5, CSS3, and vanilla JavaScript only.
+
+QA:
+- JavaScript syntax checks passed for module-04.js and lessons.js.
+- All 19 Module 4 lesson examples compiled with javac --release 8.
+- All 19 lesson example outputs matched their expected output.
+- All 19 independent-practice sample solutions compiled with javac --release 8.
+- Verified 19 lessons, 13 exercises (5/5/3), 10 module quiz questions, and 5 drills.
+
+Note: The browser practice editor is a practice/answer-comparison interface, not a Java
+compiler. Java examples were independently compiled during development QA.

@@ -1,0 +1,4 @@
+Module 6: String Class
+22 lessons, 66 lesson questions, 13 exercises, 10 mastery questions, 5 module recall drills.
+Added js/content/module-06.js and registered it in index.html. Modules 1–5 unchanged.
+Practice uses sample solutions, not a browser Java compiler. Modules 7–26 remain unfinished.
